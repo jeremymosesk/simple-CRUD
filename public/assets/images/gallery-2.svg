@@ -1,12 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Placeholder wedding image 2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
   <defs>
-    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#2b170f" />
-      <stop offset="100%" stop-color="#996534" />
+    <linearGradient id="gal2" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#102956" />
+      <stop offset="50%" stop-color="#2c66b8" />
+      <stop offset="100%" stop-color="#a5cbf7" />
     </linearGradient>
   </defs>
-  <rect width="1200" height="900" fill="url(#g2)" />
-  <rect x="220" y="200" width="760" height="500" rx="32" fill="#f7e5ca" opacity="0.2" />
-  <text x="50%" y="48%" fill="#f4e3c8" font-size="52" text-anchor="middle" font-family="Georgia, serif">27 Februari 2027</text>
-  <text x="50%" y="56%" fill="#ecd0aa" font-size="34" text-anchor="middle" font-family="Georgia, serif">Placeholder Photo 02</text>
+  <rect width="1200" height="900" fill="url(#gal2)" />
+  <g fill="none" stroke="#dbeafe" stroke-linecap="round" opacity="0.4">
+    <circle cx="600" cy="360" r="220" stroke-width="14" stroke-dasharray="42 20" />
+    <circle cx="600" cy="360" r="155" stroke-width="8" stroke-dasharray="28 16" stroke="#f3d98b" />
+  </g>
+  <path d="M600 220 L620 290 L690 310 L620 330 L600 400 L580 330 L510 310 L580 290 Z" fill="#fff4c4" opacity="0.9" />
+  <text x="600" y="740" fill="#0d2248" font-size="44" text-anchor="middle" font-family="Georgia, serif" font-style="italic">Written in the Stars</text>
+  <text x="600" y="790" fill="#1b4282" font-size="24" text-anchor="middle" font-family="Georgia, serif">Jeremy &amp; Sylvania • Moment 02</text>
 </svg>

@@ -1,100 +1,122 @@
 <script setup lang="ts">
+import { ref } from 'vue';
+import { weddingData, type GuestInfo } from '../../data/wedding';
+import CoverOverlay from './CoverOverlay.vue';
 import HeroSection from './HeroSection.vue';
 import CountdownSection from './CountdownSection.vue';
 import StorySection from './StorySection.vue';
 import GallerySection from './GallerySection.vue';
 import EventSection from './EventSection.vue';
 import RSVPSection from './RSVPSection.vue';
+import GiftSection from './GiftSection.vue';
 import FooterSection from './FooterSection.vue';
 import MusicPlayer from './MusicPlayer.vue';
-import InteractiveScene from './scene/InteractiveScene.vue';
+
+defineProps<{
+  guest?: GuestInfo | null;
+  isGuestRoute?: boolean;
+}>();
+
+const isInvitationOpened = ref(false);
+const musicPlayerRef = ref<{ startPlaying: () => void } | null>(null);
+
+function handleOpenInvitation() {
+  isInvitationOpened.value = true;
+  musicPlayerRef.value?.startPlaying();
+}
 </script>
 
 <template>
-  <div class="wedding-page">
-    <div class="glow glow-a"></div>
-    <div class="glow glow-b"></div>
+  <div class="invitation-root">
+    <CoverOverlay
+      v-if="!isInvitationOpened"
+      :guest="guest"
+      @open="handleOpenInvitation"
+    />
 
-    <nav class="nav">
+    <main class="main-app" :class="{ 'is-revealed': isInvitationOpened }">
+      <HeroSection />
+      <CountdownSection />
+      <StorySection />
+      <GallerySection />
+      <EventSection />
+      <RSVPSection :guest="guest" :is-guest-route="isGuestRoute" />
+      <GiftSection />
+      <FooterSection />
+    </main>
+
+    <!-- Floating Viding-style Bottom Quick Navigation -->
+    <nav v-if="isInvitationOpened" class="floating-bottom-nav" aria-label="Navigasi Undangan">
       <a href="#home">Home</a>
-      <a href="#countdown">Countdown</a>
+      <a href="#couple">Couple</a>
       <a href="#story">Story</a>
       <a href="#gallery">Gallery</a>
       <a href="#event">Event</a>
       <a href="#rsvp">RSVP</a>
+      <a href="#gift">E-Gift</a>
     </nav>
 
-    <HeroSection />
-    <CountdownSection />
-    <StorySection />
-    <InteractiveScene />
-    <GallerySection />
-    <EventSection />
-    <MusicPlayer />
-    <RSVPSection />
-    <FooterSection />
+    <MusicPlayer ref="musicPlayerRef" />
   </div>
 </template>
 
 <style scoped>
-.wedding-page {
+.invitation-root {
   position: relative;
-  overflow: hidden;
-  border-radius: 22px;
-  border: 1px solid rgba(233, 200, 157, 0.2);
-  background: linear-gradient(180deg, #2f1a11 0%, #1d100a 100%);
-  box-shadow: 0 26px 52px rgba(9, 4, 2, 0.48);
+  width: 100%;
 }
 
-.nav {
-  position: sticky;
-  top: 0;
-  z-index: 3;
+.main-app {
+  width: 100%;
+  opacity: 0.96;
+  transition: opacity 0.5s ease;
+}
+
+.main-app.is-revealed {
+  opacity: 1;
+}
+
+.floating-bottom-nav {
+  position: fixed;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 900;
   display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  padding: 0.8rem;
-  background: rgba(33, 17, 10, 0.72);
-  border-bottom: 1px solid rgba(232, 198, 149, 0.15);
-  backdrop-filter: blur(7px);
-}
-
-.nav a {
-  text-decoration: none;
-  color: #efd9b6;
-  font-size: 0.86rem;
-  padding: 0.3rem 0.65rem;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.45rem 0.7rem;
   border-radius: 999px;
-  border: 1px solid transparent;
-  transition: border-color 160ms ease, color 160ms ease;
+  background: rgba(11, 31, 68, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px rgba(6, 18, 42, 0.38);
+  max-width: calc(100dvw - 88px);
+  overflow-x: auto;
 }
 
-.nav a:hover {
-  border-color: rgba(238, 207, 166, 0.4);
-  color: #fff2dd;
+.floating-bottom-nav a {
+  text-decoration: none;
+  color: #dbeafe;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 0.38rem 0.65rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
-.glow {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(2px);
-  pointer-events: none;
+.floating-bottom-nav a:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
 }
 
-.glow-a {
-  width: 280px;
-  height: 280px;
-  top: -90px;
-  left: -80px;
-  background: radial-gradient(circle, rgba(198, 136, 70, 0.25) 0%, rgba(31, 18, 11, 0) 72%);
-}
-
-.glow-b {
-  width: 300px;
-  height: 300px;
-  right: -100px;
-  bottom: 14%;
-  background: radial-gradient(circle, rgba(169, 115, 56, 0.19) 0%, rgba(31, 18, 11, 0) 72%);
+@media (max-width: 640px) {
+  .floating-bottom-nav {
+    left: 12px;
+    transform: none;
+    max-width: calc(100dvw - 84px);
+  }
 }
 </style>

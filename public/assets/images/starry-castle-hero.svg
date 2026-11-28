@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#061229" />
+      <stop offset="40%" stop-color="#0e2a5c" />
+      <stop offset="75%" stop-color="#1b4d96" />
+      <stop offset="100%" stop-color="#3a74c4" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#f3d47d" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#4b84d3" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="starHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.95" />
+      <stop offset="30%" stop-color="#f0d48a" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#2457a4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="castleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17386e" />
+      <stop offset="100%" stop-color="#081733" />
+    </linearGradient>
+    <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ab8f0" stop-opacity="0" />
+      <stop offset="100%" stop-color="#e8f2ff" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#skyGrad)" />
+
+  <!-- Van Gogh painterly sky swirls -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-80 240 C160 110, 380 340, 620 220 C840 110, 1020 350, 1280 210 C1380 155, 1460 190, 1520 220" stroke="#3972c6" stroke-width="26" stroke-dasharray="55 24" opacity="0.45" />
+    <path d="M-60 285 C180 165, 400 385, 640 265 C860 155, 1040 390, 1300 250" stroke="#6aa2ea" stroke-width="14" stroke-dasharray="38 18" opacity="0.5" />
+    <path d="M-40 330 C200 210, 420 420, 660 305 C880 195, 1070 430, 1340 290" stroke="#a6cdf8" stroke-width="6" stroke-dasharray="28 16" opacity="0.4" />
+    <path d="M120 120 C310 50, 500 180, 720 100 C920 30, 1140 160, 1380 85" stroke="#285cae" stroke-width="22" stroke-dasharray="48 22" opacity="0.55" />
+    <path d="M80 155 C280 85, 480 210, 700 135 C900 65, 1120 195, 1360 120" stroke="#7fb2f0" stroke-width="8" stroke-dasharray="32 14" opacity="0.45" />
+
+    <!-- Central Van Gogh spiral -->
+    <path d="M510 250 C480 185, 580 135, 645 185 C700 230, 650 315, 575 310 C495 305, 455 215, 515 150 C585 75, 725 110, 755 205 C780 285, 700 365, 600 360" stroke="#5d95e0" stroke-width="12" stroke-dasharray="30 14" opacity="0.52" />
+    <path d="M530 245 C515 205, 575 175, 610 205 C640 230, 610 280, 565 275" stroke="#b9d8fc" stroke-width="5" stroke-dasharray="20 10" opacity="0.6" />
+  </g>
+
+  <!-- Luminous Stars & Halos -->
+  <g>
+    <circle cx="240" cy="180" r="85" fill="url(#starHalo)" />
+    <circle cx="240" cy="180" r="32" fill="none" stroke="#f0d48a" stroke-width="3" stroke-dasharray="10 8" opacity="0.7" />
+    <circle cx="240" cy="180" r="10" fill="#fff6d1" />
+
+    <circle cx="480" cy="110" r="65" fill="url(#starHalo)" />
+    <circle cx="480" cy="110" r="24" fill="none" stroke="#a6cdf8" stroke-width="2.5" stroke-dasharray="8 6" opacity="0.75" />
+    <circle cx="480" cy="110" r="7" fill="#fff8dc" />
+
+    <circle cx="880" cy="160" r="78" fill="url(#starHalo)" />
+    <circle cx="880" cy="160" r="28" fill="none" stroke="#f0d48a" stroke-width="2.5" stroke-dasharray="9 7" opacity="0.68" />
+    <circle cx="880" cy="160" r="8" fill="#fff6d1" />
+
+    <circle cx="1180" cy="190" r="110" fill="url(#moonGlow)" />
+    <path d="M1195 140 A48 48 0 1 0 1230 225 A38 38 0 1 1 1195 140 Z" fill="#fff3c4" />
+
+    <!-- Scattered twinkling stars -->
+    <g fill="#f5e1a4" opacity="0.85">
+      <circle cx="140" cy="95" r="3" />
+      <circle cx="350" cy="240" r="2.5" />
+      <circle cx="670" cy="90" r="3.2" />
+      <circle cx="760" cy="280" r="2.5" />
+      <circle cx="1010" cy="95" r="3" />
+      <circle cx="1080" cy="295" r="2.8" />
+      <circle cx="1320" cy="110" r="3.5" />
+      <circle cx="1340" cy="270" r="2.2" />
+      <circle cx="180" cy="340" r="2.5" />
+    </g>
+  </g>
+
+  <!-- Rolling Blue Hills -->
+  <path d="M0 730 Q260 635 560 705 T1120 675 T1440 715 L1440 900 L0 900 Z" fill="#133469" opacity="0.85" />
+  <path d="M0 780 Q320 710 680 765 T1440 740 L1440 900 L0 900 Z" fill="#0c244d" />
+
+  <!-- Fairytale Princess Castle Silhouette -->
+  <g transform="translate(470, 320)" fill="url(#castleGrad)">
+    <!-- Distant side spires -->
+    <rect x="35" y="210" width="44" height="190" />
+    <polygon points="30,210 57,145 84,210" fill="#214f96" />
+    <line x1="57" y1="145" x2="57" y2="128" stroke="#f0d48a" stroke-width="2" />
+    <circle cx="57" cy="126" r="3" fill="#f0d48a" />
+
+    <rect x="421" y="210" width="44" height="190" />
+    <polygon points="416,210 443,145 470,210" fill="#214f96" />
+    <line x1="443" y1="145" x2="443" y2="128" stroke="#f0d48a" stroke-width="2" />
+    <circle cx="443" cy="126" r="3" fill="#f0d48a" />
+
+    <!-- Left & Right mid towers -->
+    <rect x="105" y="165" width="56" height="235" />
+    <polygon points="98,165 133,82 168,165" fill="#275cb0" />
+    <line x1="133" y1="82" x2="133" y2="62" stroke="#f0d48a" stroke-width="2" />
+    <circle cx="133" cy="60" r="3.5" fill="#f0d48a" />
+
+    <rect x="339" y="165" width="56" height="235" />
+    <polygon points="332,165 367,82 402,165" fill="#275cb0" />
+    <line x1="367" y1="82" x2="367" y2="62" stroke="#f0d48a" stroke-width="2" />
+    <circle cx="367" cy="60" r="3.5" fill="#f0d48a" />
+
+    <!-- Castle Connecting Walls -->
+    <rect x="75" y="260" width="350" height="145" />
+
+    <!-- Grand Central Spire -->
+    <rect x="206" y="108" width="88" height="295" />
+    <polygon points="196,108 250,4 304,108" fill="#2f6bc4" />
+    <line x1="250" y1="4" x2="250" y2="-16" stroke="#f0d48a" stroke-width="2.5" />
+    <circle cx="250" cy="-18" r="4.5" fill="#fff3c4" />
+
+    <!-- Secondary flanking turrets -->
+    <rect x="172" y="190" width="36" height="210" />
+    <polygon points="168,190 190,132 212,190" fill="#2357a4" />
+
+    <rect x="292" y="190" width="36" height="210" />
+    <polygon points="288,190 310,132 332,190" fill="#2357a4" />
+
+    <!-- Warm glowing arched castle windows -->
+    <g fill="#f7df9c" opacity="0.88">
+      <path d="M242 155 A8 8 0 0 1 258 155 L258 178 L242 178 Z" />
+      <path d="M236 225 A14 14 0 0 1 264 225 L264 260 L236 260 Z" />
+      <path d="M127 205 A6 6 0 0 1 139 205 L139 225 L127 225 Z" />
+      <path d="M361 205 A6 6 0 0 1 373 205 L373 225 L361 225 Z" />
+      <path d="M52 245 A5 5 0 0 1 62 245 L62 262 L52 262 Z" />
+      <path d="M438 245 A5 5 0 0 1 448 245 L448 262 L438 262 Z" />
+      <!-- Grand entrance arch -->
+      <path d="M226 365 A24 24 0 0 1 274 365 L274 405 L226 405 Z" fill="#102752" stroke="#f0d48a" stroke-width="2" />
+    </g>
+  </g>
+
+  <!-- Soft dreamy blue-white mist along bottom -->
+  <rect x="0" y="700" width="1440" height="200" fill="url(#mistGrad)" />
+</svg>

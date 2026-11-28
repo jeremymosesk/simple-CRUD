@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="gal5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#143670" />
+      <stop offset="50%" stop-color="#3b74c7" />
+      <stop offset="100%" stop-color="#cfe3fc" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#gal5)" />
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" opacity="0.32">
+    <path d="M-40 260 C240 140, 520 350, 820 200 C1020 110, 1140 200, 1240 180" stroke-width="20" stroke-dasharray="46 20" />
+    <path d="M-40 620 C240 500, 520 710, 820 560 C1020 470, 1140 560, 1240 540" stroke-width="14" stroke-dasharray="36 16" />
+  </g>
+  <circle cx="600" cy="370" r="85" fill="none" stroke="#f0d48a" stroke-width="3" opacity="0.85" />
+  <circle cx="655" cy="370" r="85" fill="none" stroke="#eef5ff" stroke-width="3" opacity="0.85" />
+  <text x="600" y="740" fill="#0d2248" font-size="44" text-anchor="middle" font-family="Georgia, serif" font-style="italic">Forever &amp; Always</text>
+  <text x="600" y="790" fill="#1b4282" font-size="24" text-anchor="middle" font-family="Georgia, serif">Jeremy &amp; Sylvania • Moment 05</text>
+</svg>

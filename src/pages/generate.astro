@@ -1,0 +1,12 @@
+---
+import InvitationLayout from '../layouts/InvitationLayout.astro';
+import GuestGenerator from '../components/wedding/GuestGenerator.vue';
+import { weddingData } from '../data/wedding';
+---
+
+<InvitationLayout
+  title={`Generator Link Tamu — ${weddingData.couple.display}`}
+  description="Buat tautan undangan pernikahan personal dengan URL singkat untuk setiap tamu."
+>
+  <GuestGenerator client:load />
+</InvitationLayout>

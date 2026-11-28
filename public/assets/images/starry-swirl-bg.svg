@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <radialGradient id="swirlGlow1" cx="25%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#8ab8f0" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#8ab8f0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="swirlGlow2" cx="80%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#4b84d3" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#4b84d3" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#swirlGlow1)" />
+  <rect width="1440" height="900" fill="url(#swirlGlow2)" />
+  <g fill="none" stroke-linecap="round">
+    <path d="M-60 180 C180 60, 420 280, 680 150 C920 30, 1140 240, 1500 110" stroke="#6da4ea" stroke-width="18" stroke-dasharray="44 22" opacity="0.32" />
+    <path d="M-40 420 C220 310, 480 510, 740 390 C990 275, 1210 470, 1500 350" stroke="#4b84d3" stroke-width="14" stroke-dasharray="36 20" opacity="0.24" />
+    <path d="M-80 690 C210 580, 460 790, 760 660 C1020 545, 1240 730, 1500 610" stroke="#7fb3ef" stroke-width="16" stroke-dasharray="40 20" opacity="0.28" />
+    <circle cx="320" cy="220" r="46" stroke="#c89e48" stroke-width="2" stroke-dasharray="10 8" opacity="0.32" />
+    <circle cx="1140" cy="540" r="54" stroke="#c89e48" stroke-width="2" stroke-dasharray="10 8" opacity="0.28" />
+  </g>
+</svg>

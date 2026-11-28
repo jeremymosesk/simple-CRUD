@@ -1,0 +1,102 @@
+---
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Italiana&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style is:global>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        color-scheme: light;
+        --font-display: 'Italiana', 'Cormorant Garamond', Georgia, serif;
+        --font-serif: 'Cormorant Garamond', Georgia, serif;
+        --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+        /* Blue Van Gogh x Princess Castle Palette */
+        --blue-abyss: #071329;
+        --blue-midnight: #0c2146;
+        --blue-prussian: #153872;
+        --blue-cobalt: #2357a4;
+        --blue-cerulean: #4b84d3;
+        --blue-sky: #8ab8f0;
+        --blue-mist: #dcebff;
+        --blue-ice: #eef5ff;
+        --blue-glass: rgba(242, 247, 255, 0.86);
+        --blue-glass-strong: rgba(247, 250, 255, 0.94);
+
+        --star-gold: #f0d48a;
+        --star-gold-deep: #c99f49;
+        --ink-navy: #102447;
+        --ink-muted: #425e8c;
+        --border-royal: rgba(35, 87, 164, 0.22);
+        --border-starlight: rgba(240, 212, 138, 0.45);
+        --shadow-royal: 0 22px 55px rgba(8, 25, 62, 0.16);
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: var(--font-sans);
+        min-block-size: 100dvh;
+        background-color: var(--blue-ice);
+        background-image:
+          radial-gradient(circle at 15% 10%, rgba(138, 184, 240, 0.25) 0%, transparent 45%),
+          radial-gradient(circle at 85% 25%, rgba(75, 132, 211, 0.16) 0%, transparent 50%),
+          linear-gradient(180deg, #e7f0ff 0%, #f4f8ff 45%, #e3eeff 100%);
+        color: var(--ink-navy);
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      /* Painterly subtle starry canvas background */
+      body::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background-image: url('/assets/images/starry-swirl-bg.svg');
+        background-size: cover;
+        background-position: center;
+        opacity: 0.22;
+        z-index: -1;
+      }
+
+      img,
+      svg {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

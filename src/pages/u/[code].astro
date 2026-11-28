@@ -1,0 +1,30 @@
+---
+import InvitationLayout from '../../layouts/InvitationLayout.astro';
+import WeddingInvitation from '../../components/wedding/WeddingInvitation.vue';
+import { findGuestByCode } from '../../lib/guests';
+import { weddingData } from '../../data/wedding';
+
+const code = Astro.params.code || '';
+const guestRecord = code ? await findGuestByCode(code) : null;
+
+const guestProp = guestRecord
+  ? {
+      code: guestRecord.code,
+      greeting: guestRecord.greeting,
+      name: guestRecord.name,
+      guest_quota: guestRecord.guest_quota,
+    }
+  : null;
+
+const pageTitle = guestRecord
+  ? `${guestRecord.greeting} ${guestRecord.name} — The Wedding of ${weddingData.couple.display}`
+  : `The Wedding of ${weddingData.couple.display} — ${weddingData.date.display}`;
+
+const pageDesc = guestRecord
+  ? `Undangan pernikahan khusus untuk ${guestRecord.name} — ${weddingData.couple.display} (${weddingData.date.display})`
+  : `The Wedding Celebration of ${weddingData.couple.display} - ${weddingData.date.display}`;
+---
+
+<InvitationLayout title={pageTitle} description={pageDesc}>
+  <WeddingInvitation client:load guest={guestProp} isGuestRoute={true} />
+</InvitationLayout>

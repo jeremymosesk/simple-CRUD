@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <defs>
+    <linearGradient id="gal4" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#0b1f44" />
+      <stop offset="55%" stop-color="#2255a3" />
+      <stop offset="100%" stop-color="#7fb2f0" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#gal4)" />
+  <rect x="80" y="90" width="740" height="1020" rx="370" fill="none" stroke="#f0d48a" stroke-width="3" opacity="0.65" />
+  <g fill="none" stroke="#bfdbfe" stroke-linecap="round" opacity="0.42">
+    <path d="M40 320 C240 220, 440 400, 660 280 C760 225, 820 260, 860 280" stroke-width="16" stroke-dasharray="34 16" />
+    <path d="M40 400 C240 300, 440 480, 660 360 C760 305, 820 340, 860 360" stroke-width="9" stroke-dasharray="24 12" />
+  </g>
+  <circle cx="450" cy="240" r="68" fill="#f3d98b" opacity="0.28" />
+  <circle cx="450" cy="240" r="12" fill="#fff7d6" />
+  <g transform="translate(275, 490)" fill="#0d2654" opacity="0.92">
+    <rect x="35" y="130" width="280" height="310" />
+    <rect x="130" y="55" width="90" height="120" />
+    <polygon points="120,55 175,-35 230,55" fill="#2c66b8" />
+    <polygon points="25,130 68,45 110,130" fill="#1e4d94" />
+    <polygon points="240,130 282,45 325,130" fill="#1e4d94" />
+    <path d="M161 125 A14 14 0 0 1 189 125 L189 162 L161 162 Z" fill="#f3d98b" />
+  </g>
+  <text x="450" y="1015" fill="#eef5ff" font-size="38" text-anchor="middle" font-family="Georgia, serif" font-style="italic">Castle Under Starlight</text>
+  <text x="450" y="1062" fill="#dbeafe" font-size="22" text-anchor="middle" font-family="Georgia, serif">Jeremy &amp; Sylvania • Moment 04</text>
+</svg>

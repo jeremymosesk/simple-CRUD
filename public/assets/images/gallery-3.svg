@@ -1,12 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Placeholder wedding image 3">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
   <defs>
-    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#4a2b1b" />
-      <stop offset="100%" stop-color="#7d4c28" />
+    <linearGradient id="gal3" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#071329" />
+      <stop offset="55%" stop-color="#163c78" />
+      <stop offset="100%" stop-color="#4b84d3" />
     </linearGradient>
   </defs>
-  <rect width="1200" height="900" fill="url(#g3)" />
-  <path d="M250 620 C 420 420, 780 420, 950 620" stroke="#f5dec0" stroke-opacity="0.35" stroke-width="20" fill="none" />
-  <text x="50%" y="47%" fill="#f8ead3" font-size="54" text-anchor="middle" font-family="Georgia, serif">Wedding Invitation</text>
-  <text x="50%" y="55%" fill="#e7c69b" font-size="34" text-anchor="middle" font-family="Georgia, serif">Placeholder Photo 03</text>
+  <rect width="1200" height="900" fill="url(#gal3)" />
+  <path d="M620 140 A110 110 0 1 0 700 320 A88 88 0 1 1 620 140 Z" fill="#fff3c4" opacity="0.92" />
+  <g fill="none" stroke="#8ab8f0" stroke-linecap="round" opacity="0.38">
+    <path d="M-40 500 C260 400, 520 590, 820 460 C1020 380, 1140 460, 1240 430" stroke-width="18" stroke-dasharray="38 18" />
+    <path d="M-40 570 C260 470, 520 650, 820 530 C1020 450, 1140 530, 1240 500" stroke-width="10" stroke-dasharray="28 14" />
+  </g>
+  <text x="600" y="740" fill="#eef5ff" font-size="44" text-anchor="middle" font-family="Georgia, serif" font-style="italic">Moonlit Royal Waltz</text>
+  <text x="600" y="790" fill="#bfdbfe" font-size="24" text-anchor="middle" font-family="Georgia, serif">Jeremy &amp; Sylvania • Moment 03</text>
 </svg>
